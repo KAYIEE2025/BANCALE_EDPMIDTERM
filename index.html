@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event-Driven Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2>Portfolio</h2>
+            <button class="close-btn" id="closeSidebar">&times;</button>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="#hero" class="nav-link">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#video" class="nav-link">Featured Video</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+    </aside>
+
+    <!-- Overlay for sidebar -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Hamburger Menu Button -->
+    <button class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- Hero Section with Parallax -->
+    <section class="hero" id="hero">
+        <div class="parallax-bg" id="parallaxBg"></div>
+        <canvas id="particleCanvas" class="particle-canvas"></canvas>
+        <div class="hero-content">
+            <h1 class="hero-title" id="heroTitle">Welcome to My Portfolio</h1>
+            <p class="hero-subtitle" id="heroSubtitle">KAREN KAYE BANCALE</p>
+            <button class="cta-button">Explore My Work</button>
+        </div>
+        
+        <!-- Theme Toggle -->
+        <button class="theme-toggle" id="themeToggle">
+            <span class="theme-icon">🌙</span>
+        </button>
+        
+        <!-- Floating Navigation Dots -->
+        <div class="floating-nav" id="floatingNav">
+            <div class="nav-dot active" data-section="hero"></div>
+            <div class="nav-dot" data-section="about"></div>
+            <div class="nav-dot" data-section="projects"></div>
+            <div class="nav-dot" data-section="video"></div>
+            <div class="nav-dot" data-section="skills"></div>
+            <div class="nav-dot" data-section="contact"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <h2 class="section-title reveal">About Me</h2>
+            <div class="about-content reveal">
+                <div class="about-text">
+                    <p>I'm a passionate web developer specializing in creating interactive, event-driven experiences. This portfolio demonstrates advanced JavaScript event handling, smooth animations, and responsive design.</p>
+                    <p>My focus is on building modern web applications that provide exceptional user experiences through thoughtful interactions and seamless performance.</p>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <img src="C:\Users\Toshiba\Documents\Bancale_PFMIDTERM\images\pic.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <h2 class="section-title reveal">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card reveal" data-project="1">
+                    <div class="project-image">
+                        <div class="image-placeholder">
+                            <img src="C:\Users\Toshiba\Documents\Bancale_PFMIDTERM\images\PUTOL.jpg" alt="">
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Layouting</h3>
+                        <p>Tarpaulin Layout for diffent occasions</p>
+                        <div class="project-tech">Canva</div>
+                    </div>
+                </div>
+                <div class="project-card reveal" data-project="2">
+                    <div class="project-image">
+                        <div class="image-placeholder">
+                             <img src="C:\Users\Toshiba\Documents\Bancale_PFMIDTERM\images\2.png" alt="">
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Task Management App</h3>
+                        <p>Collaborative project management with drag-and-drop</p>
+                        <div class="project-tech">Vue.js, Express, PostgreSQL</div>
+                    </div>
+                </div>
+                <div class="project-card reveal" data-project="3">
+                    <div class="project-image">
+                        <div class="image-placeholder">
+                             <img src="C:\Users\Toshiba\Documents\Bancale_PFMIDTERM\images\dash.png" alt="">
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>EvantSync System</h3>
+                        <p>Scheduling an Event in Mater Dei College</p>
+                        <div class="project-tech">Livewire</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Video Section -->
+    <section class="section video-section" id="video">
+        <div class="container">
+            <h2 class="section-title reveal">Featured Video</h2>
+            <div class="video-container reveal">
+                <video id="featuredVideo" class="featured-video" muted loop>
+                    <source src="C:\Users\Toshiba\Documents\Bancale_PFMIDTERM\videos\vid.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <div class="video-controls">
+                    <button class="video-btn play-pause-btn" id="playPauseBtn">▶️ Play</button>
+                    <button class="video-btn mute-btn" id="muteBtn">🔊</button>
+                </div>
+                <div class="video-overlay">
+                    <p>Click to play/pause • Auto-plays when visible</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <h2 class="section-title reveal">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-item reveal">
+                    <div class="skill-icon">🎨</div>
+                    <h3>Frontend Development</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Vue.js</span>
+                    </div>
+                </div>
+                <div class="skill-item reveal">
+                    <div class="skill-icon">⚙️</div>
+                    <h3>Backend Development</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Express</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Django</span>
+                    </div>
+                </div>
+                <div class="skill-item reveal">
+                    <div class="skill-icon">🗄️</div>
+                    <h3>Database & Tools</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Docker</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <h2 class="section-title reveal">Get In Touch</h2>
+            <div class="contact-content reveal">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>I'm always interested in hearing about new projects and opportunities.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <span>hello@portfolio.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📱</span>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">🌐</span>
+                            <span>www.myportfolio.com</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Event-Driven Portfolio. Built with passion and JavaScript events.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
